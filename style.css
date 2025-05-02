@@ -1,0 +1,29 @@
+body{
+    background-color: #fed9b7;
+}
+
+header {
+    background-color: #f07167;
+    color: #fdfcdc ;
+    text-align: center;
+    padding: 1em;
+}
+
+a{
+    color: #fed9b7;
+}
+
+nav {
+    background-color: #0081a7;
+    overflow: hidden;
+}
+main {
+    padding: 20px;
+}
+footer {
+    background-color: #0081a7;
+    color: #fed9b7;
+    text-align: center;
+    padding: 1em;
+}
+
