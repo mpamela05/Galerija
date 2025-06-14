@@ -1,30 +1,88 @@
-body{
-    background-color: #fed9b7;
-}
-
-header {
-    background-color: #f07167;
-    color: #fdfcdc ;
+/* Dark mode pozadina i font */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212;
+    color: #e0e0e0;
+    margin: 20px;
+  }
+  
+  /* Naslov */
+  h1 {
     text-align: center;
-    padding: 1em;
-}
-
-a{
-    color: #fdfcdc;
-}
-
-
-nav {
-    background-color: #0081a7;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #ffffff;
+  }
+  
+  /* Input za slike */
+  #fileInput {
+    display: block;
+    margin: 0 auto 30px auto;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: none;
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  #fileInput:hover {
+    background-color: #333333;
+  }
+  
+  /* Galerija - grid umjesto flex za bolji izgled */
+  #gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 15px;
+  }
+  
+  /* Svaka slika u kocki */
+  .image-container {
+    position: relative;
+    border-radius: 12px;
     overflow: hidden;
-}
-main {
-    padding: 20px;
-}
-footer {
-    background-color: #0081a7;
-    color: #fed9b7;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.7);
+    background-color: #1e1e1e;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .image-container:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Slike da pokriju container i budu oštre */
+  .image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  
+  /* Gumb za brisanje */
+  .delete-btn {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    background-color: rgba(255, 69, 58, 0.85);
+    border: none;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 28px;
     text-align: center;
-    padding: 1em;
-}
-
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    transition: background-color 0.2s ease;
+  }
+  
+  .delete-btn:hover {
+    background-color: rgba(255, 69, 58, 1);
+  }
+  
