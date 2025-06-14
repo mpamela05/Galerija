@@ -99,3 +99,10 @@ footer a {
 footer a:hover {
   text-decoration: underline;
 }
+.tekst{
+  font-size: 2rem;
+  font-style: italic;
+  font-family: 'Times New Roman', Times, serif;
+  color: #a259ff;
+  text-align: center;
+}
