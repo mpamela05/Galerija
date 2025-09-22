@@ -1,6 +1,3 @@
-
-
-
 const fileInput = document.getElementById('fileInput');
 const gallery = document.getElementById('gallery');
 
